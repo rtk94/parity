@@ -44,7 +44,7 @@ is no cross-currency math anywhere in the backend. Since then: comments
 on entries, expense categories, audit logging, multi-currency per pair,
 system administration, account data export + deletion, push
 notifications, recurring expenses, password reset via a mailed code,
-and attachments on expenses. `CLAUDE.md` carries the full phase log.
+and attachments on expenses. `docs/STATUS.md` carries the full phase log.
 
 **Android:** Phase 8 complete, plus the "Paper" design-system
 overhaul. The client ships a Kotlin + Compose single-activity app, a
@@ -67,7 +67,7 @@ Deferred items across all phases are tracked in
 ## How this was built
 
 This project was developed with Claude Code (Anthropic) assisting.
-`CLAUDE.md` holds the instructions it works from.
+`AGENTS.md` (imported by `CLAUDE.md`) holds the instructions it works from.
 
 ## License
 
