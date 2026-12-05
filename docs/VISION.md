@@ -138,7 +138,7 @@ are good, not because self-hosting requires them.
 The word "self-hosted" (and assumptions flowing from it) still appears
 in several documents written during the earlier vision. They are being
 reconciled to this document; until each is updated, **this document is
-authoritative**. Known locations: `README.md`, `CLAUDE.md`, `GEMINI.md`,
+authoritative**. Known locations: `README.md`, `AGENTS.md`,
 `docs/README.md`, `parity-spec.md`, `backend/README.md`,
 `android/README.md`, and `ROADMAP.md`.
 
@@ -154,7 +154,7 @@ To be explicit, the pivot does **not** touch:
   cents, UTC-in-DB, N-party-capable schema with two-party UX.
 - The backend API contract and error-envelope conventions.
 - The Paper design system.
-- The architecture conventions in `CLAUDE.md` (thin routes, services own
+- The architecture conventions in `AGENTS.md` (thin routes, services own
   validation/mutation, authorization-before-service, etc.).
 
 Only the **deployment philosophy** and the decisions **derived from it**

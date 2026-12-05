@@ -93,7 +93,7 @@ connection" states. Deferred from Phase 6 planning. (Issue #14.)
 Delivered via FCM across backend (device registration + a best-effort
 sender) and the Android client; see
 [ADR-0001](docs/adr/0001-push-notification-transport.md) and the
-phase-status log in `CLAUDE.md`. The catalogue covers the two core-loop
+phase-status log in `docs/STATUS.md`. The catalogue covers the two core-loop
 events (new pending entry, confirmation) plus discards, reversals, and
 relationship invites — every backend push dispatch a two-party ledger
 naturally produces. Any further events would ride the same `notify_*`

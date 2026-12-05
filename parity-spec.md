@@ -6,7 +6,7 @@ This document is a self-contained specification for the Parity application. A ca
 > ledger UI, the admin system, and the **"Paper" design system** (see
 > §5.4). The backend contract in §3–§4 and the Android client in §5
 > reflect the current implementation. The per-phase history lives in
-> the Phase status section of [`CLAUDE.md`](CLAUDE.md).
+> [`docs/STATUS.md`](docs/STATUS.md).
 
 ---
 
